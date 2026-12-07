@@ -15,3 +15,11 @@ frontend/.env.local
 .DS_Store
 .idea/
 .vscode/
+
+# Catch-all for secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+DEMO_PREP.md
